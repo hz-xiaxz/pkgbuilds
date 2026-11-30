@@ -12,13 +12,6 @@ source = "jq"
 url = "https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/linux_amd64.json"
 filter = '.url | split("/")[5]'
 
-[karere]
-# release tags are v<ver>; the repo also carries cef-* and webkitgtk-* tags
-source = "git"
-git = "https://github.com/tobagin/karere.git"
-include_regex = 'v\d+(\.\d+)+'
-prefix = "v"
-
 [zed-delta-bin]
 # same source bump.sh reads, so the two never disagree
 source = "regex"
